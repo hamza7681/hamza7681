@@ -44,18 +44,4 @@ I am proficient in the following technologies:
 ### **Other Tools**  
 ![Postman](https://skillicons.dev/icons?i=postman) ![Sentry](https://skillicons.dev/icons?i=sentry) ![npm](https://skillicons.dev/icons?i=npm) ![vscode](https://skillicons.dev/icons?i=vscode)
 
----
-
-## 🏆 **Achievements**  
-
-[![Trophy](https://github-profile-trophy.vercel.app/?username=hamza7681&theme=gruvbox&column=7&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
-## 📊 **GitHub Stats**  
-
-- **Top Languages**:  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hamza7681&layout=compact&theme=dark&langs_count=10)  
----
-
 Feel free to reach out or connect! Let's create something extraordinary together! 🚀
