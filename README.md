@@ -134,13 +134,6 @@ I'm a **Senior Full Stack Engineer** from **Lahore, Pakistan** with **5+ years o
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hamza7681&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
 </p>
  
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hamza7681/hamza7681/output/github-snake-dark.svg"/>
-    <img width="100%" src="https://raw.githubusercontent.com/hamza7681/hamza7681/output/github-snake.svg" alt="Contribution Snake"/>
-  </picture>
-</p>
- 
 ---
  
 <p align="center">
